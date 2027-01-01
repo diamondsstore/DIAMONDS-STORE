@@ -1,0 +1,2 @@
+# DIAMONDS-STORE
+Diamonds
